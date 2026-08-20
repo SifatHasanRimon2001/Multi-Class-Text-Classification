@@ -1,0 +1,70 @@
+trial,model,representation,axis,value,config,val_accuracy,val_f1_macro,seconds,verdict,note
+1,TextPreprocessor,TF-IDF (probe),normaliser,none,"{""normaliser"": ""none"", ""probe"": ""TF-IDF + LogisticRegression""}",0.6555,0.6543,14.1,rejected,"55,078 distinct types after normalisation"
+2,TextPreprocessor,TF-IDF (probe),normaliser,stem,"{""normaliser"": ""stem"", ""probe"": ""TF-IDF + LogisticRegression""}",0.663,0.66124,12.6,rejected,"39,273 distinct types after normalisation"
+3,TextPreprocessor,TF-IDF (probe),normaliser,lemma,"{""normaliser"": ""lemma"", ""probe"": ""TF-IDF + LogisticRegression""}",0.663,0.6617,12.0,selected,"49,512 distinct types after normalisation"
+4,LogisticRegression[BoW],BoW,C,0.25,"{""C"": 0.25, ""max_iter"": 400, ""solver"": ""lbfgs""}",0.595,0.59601,13.0,selected,
+5,LogisticRegression[BoW],BoW,C,0.5,"{""C"": 0.5, ""max_iter"": 400, ""solver"": ""lbfgs""}",0.591,0.5925,14.7,rejected,
+6,LogisticRegression[BoW],BoW,C,1.0,"{""C"": 1.0, ""max_iter"": 400, ""solver"": ""lbfgs""}",0.587,0.58846,15.6,rejected,
+7,LogisticRegression[BoW],BoW,C,2.0,"{""C"": 2.0, ""max_iter"": 400, ""solver"": ""lbfgs""}",0.583,0.58488,17.2,rejected,
+8,LogisticRegression[BoW],BoW,C,4.0,"{""C"": 4.0, ""max_iter"": 400, ""solver"": ""lbfgs""}",0.5735,0.57514,19.0,rejected,
+9,LogisticRegression[BoW],BoW,C,8.0,"{""C"": 8.0, ""max_iter"": 400, ""solver"": ""lbfgs""}",0.569,0.57065,23.1,rejected,
+10,LogisticRegression[TF-IDF],TF-IDF,C,0.25,"{""C"": 0.25, ""max_iter"": 400, ""solver"": ""lbfgs""}",0.629,0.62395,5.8,rejected,
+11,LogisticRegression[TF-IDF],TF-IDF,C,0.5,"{""C"": 0.5, ""max_iter"": 400, ""solver"": ""lbfgs""}",0.6325,0.62837,6.5,rejected,
+12,LogisticRegression[TF-IDF],TF-IDF,C,1.0,"{""C"": 1.0, ""max_iter"": 400, ""solver"": ""lbfgs""}",0.6335,0.63075,8.3,selected,
+13,LogisticRegression[TF-IDF],TF-IDF,C,2.0,"{""C"": 2.0, ""max_iter"": 400, ""solver"": ""lbfgs""}",0.63,0.62803,9.0,rejected,
+14,LogisticRegression[TF-IDF],TF-IDF,C,4.0,"{""C"": 4.0, ""max_iter"": 400, ""solver"": ""lbfgs""}",0.623,0.62113,8.5,rejected,
+15,LogisticRegression[TF-IDF],TF-IDF,C,8.0,"{""C"": 8.0, ""max_iter"": 400, ""solver"": ""lbfgs""}",0.624,0.62268,9.6,rejected,
+16,NaiveBayes[BoW],BoW,alpha,0.01,"{""alpha"": 0.01, ""variant"": ""multinomial""}",0.6165,0.61475,0.0,rejected,
+17,NaiveBayes[BoW],BoW,alpha,0.05,"{""alpha"": 0.05, ""variant"": ""multinomial""}",0.6245,0.62253,0.0,rejected,
+18,NaiveBayes[BoW],BoW,alpha,0.1,"{""alpha"": 0.1, ""variant"": ""multinomial""}",0.632,0.62997,0.0,rejected,
+19,NaiveBayes[BoW],BoW,alpha,0.3,"{""alpha"": 0.3, ""variant"": ""multinomial""}",0.6345,0.63135,0.0,selected,
+20,NaiveBayes[BoW],BoW,alpha,1.0,"{""alpha"": 1.0, ""variant"": ""multinomial""}",0.63,0.62654,0.0,rejected,
+21,NaiveBayes[BoW],BoW,alpha,3.0,"{""alpha"": 3.0, ""variant"": ""multinomial""}",0.614,0.60696,0.0,rejected,
+22,NaiveBayes[TF-IDF],TF-IDF,alpha,0.01,"{""alpha"": 0.01, ""variant"": ""multinomial""}",0.6265,0.624,0.0,rejected,
+23,NaiveBayes[TF-IDF],TF-IDF,alpha,0.05,"{""alpha"": 0.05, ""variant"": ""multinomial""}",0.6325,0.62895,0.0,rejected,
+24,NaiveBayes[TF-IDF],TF-IDF,alpha,0.1,"{""alpha"": 0.1, ""variant"": ""multinomial""}",0.632,0.62713,0.0,rejected,
+25,NaiveBayes[TF-IDF],TF-IDF,alpha,0.3,"{""alpha"": 0.3, ""variant"": ""multinomial""}",0.6355,0.62961,0.0,selected,
+26,NaiveBayes[TF-IDF],TF-IDF,alpha,1.0,"{""alpha"": 1.0, ""variant"": ""multinomial""}",0.628,0.61965,0.0,rejected,
+27,NaiveBayes[TF-IDF],TF-IDF,alpha,3.0,"{""alpha"": 3.0, ""variant"": ""multinomial""}",0.6175,0.60689,0.0,rejected,
+28,NaiveBayes[BoW],BoW,variant,multinomial,"{""alpha"": 0.3, ""variant"": ""multinomial""}",0.6345,0.63135,0.0,selected,F5 predicts complement gains nothing on a balanced corpus
+29,NaiveBayes[BoW],BoW,variant,complement,"{""alpha"": 0.3, ""variant"": ""complement""}",0.64,0.62717,0.0,rejected,F5 predicts complement gains nothing on a balanced corpus
+30,NaiveBayes[TF-IDF],TF-IDF,variant,multinomial,"{""alpha"": 0.3, ""variant"": ""multinomial""}",0.6355,0.62961,0.0,rejected,F5 predicts complement gains nothing on a balanced corpus
+31,NaiveBayes[TF-IDF],TF-IDF,variant,complement,"{""alpha"": 0.3, ""variant"": ""complement""}",0.6535,0.64103,0.0,selected,F5 predicts complement gains nothing on a balanced corpus
+32,RandomForest[TF-IDF],TF-IDF,n_estimators,50,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 1, ""n_estimators"": 50}",0.569,0.5636,2.4,rejected,
+33,RandomForest[TF-IDF],TF-IDF,n_estimators,100,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 1, ""n_estimators"": 100}",0.582,0.57446,4.8,rejected,
+34,RandomForest[TF-IDF],TF-IDF,n_estimators,200,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 1, ""n_estimators"": 200}",0.5875,0.5799,10.2,rejected,
+35,RandomForest[TF-IDF],TF-IDF,n_estimators,300,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 1, ""n_estimators"": 300}",0.593,0.58599,16.1,selected,
+36,RandomForest[TF-IDF],TF-IDF,max_features,sqrt,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 1, ""n_estimators"": 300}",0.593,0.58599,15.6,rejected,
+37,RandomForest[TF-IDF],TF-IDF,max_features,log2,"{""max_features"": ""log2"", ""min_samples_leaf"": 1, ""n_estimators"": 300}",0.628,0.62082,11.8,selected,
+38,RandomForest[TF-IDF],TF-IDF,max_features,0.01,"{""max_features"": 0.01, ""min_samples_leaf"": 1, ""n_estimators"": 300}",0.579,0.57176,17.8,rejected,
+39,RandomForest[TF-IDF],TF-IDF,min_samples_leaf,1,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 1, ""n_estimators"": 300}",0.593,0.58599,14.9,rejected,
+40,RandomForest[TF-IDF],TF-IDF,min_samples_leaf,3,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 3, ""n_estimators"": 300}",0.6,0.59169,3.1,selected,
+41,RandomForest[TF-IDF],TF-IDF,min_samples_leaf,10,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 10, ""n_estimators"": 300}",0.583,0.57353,1.8,rejected,
+42,RandomForest[BoW],BoW,transfer,TF-IDF optimum,"{""max_features"": ""log2"", ""min_samples_leaf"": 3, ""n_estimators"": 300}",0.63,0.62255,1.0,selected,configuration carried from TF-IDF; tree splits are invariant to monotone feature rescaling
+43,RandomForest[BoW],BoW,transfer,sqrt control,"{""max_features"": ""sqrt"", ""min_samples_leaf"": 3, ""n_estimators"": 300}",0.587,0.57847,2.8,rejected,control: max_features=sqrt instead of the transferred log2
+44,DNN[TF-IDF],TF-IDF,hidden,"(256, 128)","{""dropout"": ""0.4"", ""hidden"": ""(256, 128)"", ""learning_rate"": ""0.001""}",0.64,0.62912,6.2,rejected,2 epochs before early stop
+45,DNN[TF-IDF],TF-IDF,hidden,"(512, 256)","{""dropout"": ""0.4"", ""hidden"": ""(512, 256)"", ""learning_rate"": ""0.001""}",0.644,0.64,9.0,selected,2 epochs before early stop
+46,DNN[TF-IDF],TF-IDF,hidden,"(1024, 512)","{""dropout"": ""0.4"", ""hidden"": ""(1024, 512)"", ""learning_rate"": ""0.001""}",0.6415,0.63938,16.7,rejected,2 epochs before early stop
+47,DNN[TF-IDF],TF-IDF,dropout,0.2,"{""dropout"": ""0.2"", ""hidden"": ""(512, 256)"", ""learning_rate"": ""0.001""}",0.6475,0.64493,10.4,selected,2 epochs before early stop
+48,DNN[TF-IDF],TF-IDF,dropout,0.4,"{""dropout"": ""0.4"", ""hidden"": ""(512, 256)"", ""learning_rate"": ""0.001""}",0.644,0.64,9.4,rejected,2 epochs before early stop
+49,DNN[TF-IDF],TF-IDF,dropout,0.6,"{""dropout"": ""0.6"", ""hidden"": ""(512, 256)"", ""learning_rate"": ""0.001""}",0.6445,0.63551,9.2,rejected,2 epochs before early stop
+50,DNN[TF-IDF],TF-IDF,learning_rate,0.0003,"{""dropout"": ""0.2"", ""hidden"": ""(512, 256)"", ""learning_rate"": ""0.0003""}",0.62,0.60172,9.5,rejected,2 epochs before early stop
+51,DNN[TF-IDF],TF-IDF,learning_rate,0.001,"{""dropout"": ""0.2"", ""hidden"": ""(512, 256)"", ""learning_rate"": ""0.001""}",0.6475,0.64493,9.4,selected,2 epochs before early stop
+52,DNN[TF-IDF],TF-IDF,learning_rate,0.003,"{""dropout"": ""0.2"", ""hidden"": ""(512, 256)"", ""learning_rate"": ""0.003""}",0.6465,0.6444,9.8,rejected,2 epochs before early stop
+53,DNN[BoW],BoW,learning_rate,0.0003,"{""dropout"": ""0.2"", ""hidden"": ""(512, 256)"", ""learning_rate"": ""0.0003""}",0.6425,0.63851,11.2,selected,unnormalised counts - re-tuned because scale differs from TF-IDF
+54,DNN[BoW],BoW,learning_rate,0.001,"{""dropout"": ""0.2"", ""hidden"": ""(512, 256)"", ""learning_rate"": ""0.001""}",0.63,0.6226,10.9,rejected,unnormalised counts - re-tuned because scale differs from TF-IDF
+55,LSTM[GloVe],GloVe,trainable_embedding,False,"{""dropout"": ""0.3"", ""learning_rate"": ""0.001"", ""trainable_embedding"": ""False"", ""units"": ""128""}",0.6195,0.60888,36.2,rejected,2 epochs before early stop
+56,LSTM[GloVe],GloVe,trainable_embedding,True,"{""dropout"": ""0.3"", ""learning_rate"": ""0.001"", ""trainable_embedding"": ""True"", ""units"": ""128""}",0.6335,0.62767,33.9,selected,2 epochs before early stop
+57,LSTM[GloVe],GloVe,units,64,"{""dropout"": ""0.3"", ""learning_rate"": ""0.001"", ""trainable_embedding"": ""True"", ""units"": ""64""}",0.588,0.56741,17.5,rejected,2 epochs before early stop
+58,LSTM[GloVe],GloVe,units,128,"{""dropout"": ""0.3"", ""learning_rate"": ""0.001"", ""trainable_embedding"": ""True"", ""units"": ""128""}",0.6335,0.62767,33.9,rejected,2 epochs before early stop
+59,LSTM[GloVe],GloVe,units,256,"{""dropout"": ""0.3"", ""learning_rate"": ""0.001"", ""trainable_embedding"": ""True"", ""units"": ""256""}",0.6435,0.63721,46.1,selected,2 epochs before early stop
+60,LSTM[GloVe],GloVe,dropout,0.2,"{""dropout"": ""0.2"", ""learning_rate"": ""0.001"", ""trainable_embedding"": ""True"", ""units"": ""256""}",0.607,0.5799,45.0,rejected,2 epochs before early stop
+61,LSTM[GloVe],GloVe,dropout,0.3,"{""dropout"": ""0.3"", ""learning_rate"": ""0.001"", ""trainable_embedding"": ""True"", ""units"": ""256""}",0.6435,0.63721,44.5,selected,2 epochs before early stop
+62,LSTM[GloVe],GloVe,dropout,0.5,"{""dropout"": ""0.5"", ""learning_rate"": ""0.001"", ""trainable_embedding"": ""True"", ""units"": ""256""}",0.61,0.5947,43.9,rejected,2 epochs before early stop
+63,LSTM[GloVe],GloVe,learning_rate,0.0003,"{""dropout"": ""0.3"", ""learning_rate"": ""0.0003"", ""trainable_embedding"": ""True"", ""units"": ""256""}",0.6065,0.59542,42.7,rejected,2 epochs before early stop
+64,LSTM[GloVe],GloVe,learning_rate,0.001,"{""dropout"": ""0.3"", ""learning_rate"": ""0.001"", ""trainable_embedding"": ""True"", ""units"": ""256""}",0.6435,0.63721,41.4,selected,2 epochs before early stop
+65,LSTM[GloVe],GloVe,learning_rate,0.003,"{""dropout"": ""0.3"", ""learning_rate"": ""0.003"", ""trainable_embedding"": ""True"", ""units"": ""256""}",0.614,0.61166,41.6,rejected,2 epochs before early stop
+66,LSTM[Skip-gram],Skip-gram,trainable_embedding,False,"{""dropout"": ""0.3"", ""learning_rate"": ""0.001"", ""trainable_embedding"": ""False"", ""units"": ""256""}",0.5865,0.57258,35.6,selected,2 epochs before early stop
+67,LSTM[Skip-gram],Skip-gram,trainable_embedding,True,"{""dropout"": ""0.3"", ""learning_rate"": ""0.001"", ""trainable_embedding"": ""True"", ""units"": ""256""}",0.572,0.56398,39.5,rejected,2 epochs before early stop
+68,GRU[GloVe],GloVe,units,64,"{""dropout"": ""0.3"", ""learning_rate"": ""0.001"", ""trainable_embedding"": ""True"", ""units"": ""64""}",0.5225,0.49434,16.4,rejected,2 epochs before early stop
+69,GRU[GloVe],GloVe,units,128,"{""dropout"": ""0.3"", ""learning_rate"": ""0.001"", ""trainable_embedding"": ""True"", ""units"": ""128""}",0.5725,0.54614,28.3,selected,2 epochs before early stop

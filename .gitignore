@@ -1,17 +1,24 @@
 # =============================================================================================
 # Multi-Class Text Classification benchmark
 #
-# What IS committed, deliberately:
-#   project.ipynb            the executed deliverable, ~4.6 MB with 25 embedded figures.
+# COMMITTED, deliberately:
+#   project.ipynb            the executed deliverable, ~9 MB with 108 embedded figures.
 #                            Large for a notebook, but the rendered outputs ARE the deliverable
 #                            (spec §11) and GitHub renders them inline. Well under the 100 MB
 #                            hard limit, so no Git LFS needed.
 #   outputs/results/         ~220 KB of CSV/JSON evidence: master comparison, tuning log,
-#                            decision record, classification reports, custody audit, manifest.
-#   outputs/figures/         ~4.3 MB of PNGs, also embedded in the notebook.
+#                            decision record, classification reports, custody audit, manifest,
+#                            requirements lock.
+#   outputs/figures/         ~10 MB of PNGs, one chart each, also embedded in the notebook.
 #
-# What is NOT committed: the corpus, the GloVe vectors, the trained models and the caches.
-# All four are large and all four regenerate from the notebook.
+# NOT committed: the corpus, the GloVe vectors, the trained models, the caches. All four are
+# large and all four regenerate by re-running the notebook.
+#
+# Note on filenames: the results registry and tuning log carry the config fingerprint
+# (e.g. tuning_log__b3fa1d6557.csv). Changing a setting - or even moving the project, since
+# DATA_DIR is part of the config - produces a new hash and therefore new files. That is
+# intentional: it stops a run from silently resuming someone else's settings. Old
+# fingerprinted files are safe to delete once you no longer need that run's evidence.
 # =============================================================================================
 
 # --- Corpus and pretrained vectors (~1.8 GB) -------------------------------------------------
@@ -22,12 +29,12 @@ glove/
 # --- Regenerable notebook outputs ------------------------------------------------------------
 # models/    ~1.8 GB — 22 serialised models; each sequence model carries a 40k x 300 embedding.
 # artifacts/ ~93 MB  — hash-keyed caches (tokenised corpus, GloVe subset, Word2Vec, curves).
-# Deleting either is safe: §6 retrains and §7 rescores. Note that removing models/ means
-# §8.6's error inspection has to retrain the champion on the next run.
+# Deleting either is safe: §6 retrains and §7 rescores. Removing models/ only means §8.6's
+# error inspection has to reload a champion that is no longer on disk, so re-run §6 first.
 outputs/models/
 outputs/artifacts/
 
-# Belt and braces: keep serialised models out of the index wherever they land.
+# Belt and braces: keep serialised models and caches out of the index wherever they land.
 *.keras
 *.h5
 *.ckpt
@@ -65,12 +72,12 @@ nltk_data/
 tmp/
 scratch/
 
-# --- Secrets ---------------------------------------------------------------------------------
+# --- Secrets -----------------------------------------------------------------------------------
 .env
 .env.*
 !.env.example
 
-# --- Editors and OS --------------------------------------------------------------------------
+# --- Editors and OS ----------------------------------------------------------------------------
 .vscode/
 .idea/
 *.swp

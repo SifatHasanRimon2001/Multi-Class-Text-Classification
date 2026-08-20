@@ -1,0 +1,10 @@
+,Bag of Words,TF-IDF,GloVe,Skip-gram
+type,sparse count,sparse weighted,dense pretrained,dense learned
+fitted on,training fold only,training fold only,"glove.6B.300d (Wikipedia + Gigaword), mapped to corpus vocabulary",training fold only (Word2Vec sg=1)
+dimensionality,"30,000","30,000",300,300
+vocabulary cut-off,"max_features=30,000, min_df=3, max_df=0.5","max_features=30,000, min_df=3, max_df=0.5","SEQ_VOCAB_SIZE=40,000","SEQ_VOCAB_SIZE=40,000, min_count=3"
+n-gram range,"(1, 2)","(1, 2)",unigram (sequence model),unigram (sequence model)
+sequence length,n/a - order discarded,n/a - order discarded,100,100
+padding / truncation,n/a,n/a,"post / post, mask_zero=True","post / post, mask_zero=True"
+OOV handling,unseen terms dropped at transform time,unseen terms dropped at transform time,"<OOV> at index 1; unmatched types get N(0, 0.1) init","<OOV> at index 1; unmatched types get N(0, 0.1) init"
+weighting,raw term counts,"sublinear TF x IDF, L2-normalised",-,"window=5, negative=10, epochs=5"

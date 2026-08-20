@@ -1,0 +1,1652 @@
+{
+  "GloVe + BiLSTM": {
+    "Business & Finance": {
+      "precision": 0.5049900199600799,
+      "recall": 0.506,
+      "f1-score": 0.5054945054945055,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.7142857142857143,
+      "recall": 0.9,
+      "f1-score": 0.7964601769911505,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.5176715176715176,
+      "recall": 0.498,
+      "f1-score": 0.5076452599388379,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.6032608695652174,
+      "recall": 0.666,
+      "f1-score": 0.6330798479087453,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.7447698744769874,
+      "recall": 0.712,
+      "f1-score": 0.7280163599182005,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.7265917602996255,
+      "recall": 0.776,
+      "f1-score": 0.7504835589941973,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.8161209068010076,
+      "recall": 0.648,
+      "f1-score": 0.7224080267558528,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6857142857142857,
+      "recall": 0.72,
+      "f1-score": 0.7024390243902439,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.639225181598063,
+      "recall": 0.528,
+      "f1-score": 0.5783132530120482,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.8404907975460123,
+      "recall": 0.822,
+      "f1-score": 0.8311425682507584,
+      "support": 500.0
+    },
+    "accuracy": 0.6776,
+    "macro avg": {
+      "precision": 0.679312092791851,
+      "recall": 0.6776000000000001,
+      "f1-score": 0.675548258165454,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6793120927918511,
+      "recall": 0.6776,
+      "f1-score": 0.6755482581654539,
+      "support": 5000.0
+    }
+  },
+  "GloVe + BiGRU": {
+    "Business & Finance": {
+      "precision": 0.5095693779904307,
+      "recall": 0.426,
+      "f1-score": 0.46405228758169936,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.6996904024767802,
+      "recall": 0.904,
+      "f1-score": 0.7888307155322862,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.562929061784897,
+      "recall": 0.492,
+      "f1-score": 0.5250800426894343,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.6044362292051756,
+      "recall": 0.654,
+      "f1-score": 0.6282420749279539,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.6734348561759729,
+      "recall": 0.796,
+      "f1-score": 0.7296058661778185,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.7883720930232558,
+      "recall": 0.678,
+      "f1-score": 0.7290322580645161,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.7920560747663551,
+      "recall": 0.678,
+      "f1-score": 0.7306034482758621,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6573913043478261,
+      "recall": 0.756,
+      "f1-score": 0.7032558139534884,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.589098532494759,
+      "recall": 0.562,
+      "f1-score": 0.5752302968270215,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.8730853391684902,
+      "recall": 0.798,
+      "f1-score": 0.8338557993730408,
+      "support": 500.0
+    },
+    "accuracy": 0.6744,
+    "macro avg": {
+      "precision": 0.6750063271433943,
+      "recall": 0.6744000000000001,
+      "f1-score": 0.6707788603403122,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6750063271433943,
+      "recall": 0.6744,
+      "f1-score": 0.6707788603403122,
+      "support": 5000.0
+    }
+  },
+  "TF-IDF + DNN": {
+    "Business & Finance": {
+      "precision": 0.5830815709969789,
+      "recall": 0.386,
+      "f1-score": 0.4645006016847172,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.8227360308285164,
+      "recall": 0.854,
+      "f1-score": 0.8380765456329735,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.5334821428571429,
+      "recall": 0.478,
+      "f1-score": 0.5042194092827004,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.6091081593927894,
+      "recall": 0.642,
+      "f1-score": 0.6251217137293087,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.6710097719869706,
+      "recall": 0.824,
+      "f1-score": 0.7396768402154399,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.7617021276595745,
+      "recall": 0.716,
+      "f1-score": 0.7381443298969073,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.6809269162210339,
+      "recall": 0.764,
+      "f1-score": 0.7200754005655042,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6571936056838366,
+      "recall": 0.74,
+      "f1-score": 0.6961429915333961,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.5510204081632653,
+      "recall": 0.54,
+      "f1-score": 0.5454545454545454,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.8532494758909853,
+      "recall": 0.814,
+      "f1-score": 0.8331627430910952,
+      "support": 500.0
+    },
+    "accuracy": 0.6758,
+    "macro avg": {
+      "precision": 0.6723510209681094,
+      "recall": 0.6758,
+      "f1-score": 0.6704575121086587,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6723510209681094,
+      "recall": 0.6758,
+      "f1-score": 0.6704575121086588,
+      "support": 5000.0
+    }
+  },
+  "BoW + DNN": {
+    "Business & Finance": {
+      "precision": 0.5129310344827587,
+      "recall": 0.476,
+      "f1-score": 0.49377593360995853,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.799249530956848,
+      "recall": 0.852,
+      "f1-score": 0.8247821878025169,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.541019955654102,
+      "recall": 0.488,
+      "f1-score": 0.5131440588853838,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.5380875202593193,
+      "recall": 0.664,
+      "f1-score": 0.594449418084154,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.7140151515151515,
+      "recall": 0.754,
+      "f1-score": 0.7334630350194552,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.7239382239382239,
+      "recall": 0.75,
+      "f1-score": 0.7367387033398821,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.7045454545454546,
+      "recall": 0.682,
+      "f1-score": 0.693089430894309,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.686046511627907,
+      "recall": 0.708,
+      "f1-score": 0.6968503937007874,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.5665914221218962,
+      "recall": 0.502,
+      "f1-score": 0.5323435843054083,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.8654708520179372,
+      "recall": 0.772,
+      "f1-score": 0.8160676532769556,
+      "support": 500.0
+    },
+    "accuracy": 0.6648,
+    "macro avg": {
+      "precision": 0.6651895657119599,
+      "recall": 0.6648000000000001,
+      "f1-score": 0.6634704398918811,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6651895657119599,
+      "recall": 0.6648,
+      "f1-score": 0.6634704398918811,
+      "support": 5000.0
+    }
+  },
+  "GloVe + DNN": {
+    "Business & Finance": {
+      "precision": 0.5511221945137157,
+      "recall": 0.442,
+      "f1-score": 0.49056603773584906,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.7508591065292096,
+      "recall": 0.874,
+      "f1-score": 0.8077634011090573,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.5541561712846348,
+      "recall": 0.44,
+      "f1-score": 0.49052396878483834,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.6237006237006237,
+      "recall": 0.6,
+      "f1-score": 0.6116207951070336,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.7026022304832714,
+      "recall": 0.756,
+      "f1-score": 0.7283236994219653,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.6848591549295775,
+      "recall": 0.778,
+      "f1-score": 0.7284644194756554,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.6927592954990215,
+      "recall": 0.708,
+      "f1-score": 0.7002967359050445,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6958174904942965,
+      "recall": 0.732,
+      "f1-score": 0.7134502923976608,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.5435244161358811,
+      "recall": 0.512,
+      "f1-score": 0.5272914521112255,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.7904761904761904,
+      "recall": 0.83,
+      "f1-score": 0.8097560975609757,
+      "support": 500.0
+    },
+    "accuracy": 0.6672,
+    "macro avg": {
+      "precision": 0.6589876874046422,
+      "recall": 0.6672,
+      "f1-score": 0.6608056899609306,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6589876874046423,
+      "recall": 0.6672,
+      "f1-score": 0.6608056899609305,
+      "support": 5000.0
+    }
+  },
+  "TF-IDF + LogisticRegression": {
+    "Business & Finance": {
+      "precision": 0.5098039215686274,
+      "recall": 0.468,
+      "f1-score": 0.4880083420229406,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.7943396226415095,
+      "recall": 0.842,
+      "f1-score": 0.8174757281553398,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.5619047619047619,
+      "recall": 0.472,
+      "f1-score": 0.5130434782608696,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.587890625,
+      "recall": 0.602,
+      "f1-score": 0.5948616600790514,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.6856649395509499,
+      "recall": 0.794,
+      "f1-score": 0.7358665430954587,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.7210626185958254,
+      "recall": 0.76,
+      "f1-score": 0.7400194741966893,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.7010309278350515,
+      "recall": 0.68,
+      "f1-score": 0.6903553299492385,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6291946308724832,
+      "recall": 0.75,
+      "f1-score": 0.6843065693430657,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.5682326621923938,
+      "recall": 0.508,
+      "f1-score": 0.5364308342133052,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.8539325842696629,
+      "recall": 0.76,
+      "f1-score": 0.8042328042328042,
+      "support": 500.0
+    },
+    "accuracy": 0.6636,
+    "macro avg": {
+      "precision": 0.6613057294431266,
+      "recall": 0.6636,
+      "f1-score": 0.6604600763548764,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6613057294431265,
+      "recall": 0.6636,
+      "f1-score": 0.6604600763548764,
+      "support": 5000.0
+    }
+  },
+  "GloVe + LSTM": {
+    "Business & Finance": {
+      "precision": 0.5392156862745098,
+      "recall": 0.44,
+      "f1-score": 0.4845814977973568,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.7854609929078015,
+      "recall": 0.886,
+      "f1-score": 0.8327067669172933,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.5346756152125279,
+      "recall": 0.478,
+      "f1-score": 0.5047518479408659,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.5848375451263538,
+      "recall": 0.648,
+      "f1-score": 0.6148007590132827,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.6690140845070423,
+      "recall": 0.76,
+      "f1-score": 0.7116104868913857,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.6950998185117967,
+      "recall": 0.766,
+      "f1-score": 0.7288296860133207,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.7280701754385965,
+      "recall": 0.664,
+      "f1-score": 0.694560669456067,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6392294220665499,
+      "recall": 0.73,
+      "f1-score": 0.6816059757236228,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.6,
+      "recall": 0.462,
+      "f1-score": 0.5220338983050847,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.8205645161290323,
+      "recall": 0.814,
+      "f1-score": 0.8172690763052208,
+      "support": 500.0
+    },
+    "accuracy": 0.6648,
+    "macro avg": {
+      "precision": 0.659616785617421,
+      "recall": 0.6648,
+      "f1-score": 0.65927506643635,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.659616785617421,
+      "recall": 0.6648,
+      "f1-score": 0.6592750664363499,
+      "support": 5000.0
+    }
+  },
+  "TF-IDF + NaiveBayes": {
+    "Business & Finance": {
+      "precision": 0.6025236593059937,
+      "recall": 0.382,
+      "f1-score": 0.4675642594859241,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.7198748043818466,
+      "recall": 0.92,
+      "f1-score": 0.8077260755048288,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.6678832116788321,
+      "recall": 0.366,
+      "f1-score": 0.4728682170542636,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.6552511415525114,
+      "recall": 0.574,
+      "f1-score": 0.6119402985074627,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.6111908177905309,
+      "recall": 0.852,
+      "f1-score": 0.7117794486215538,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.6857142857142857,
+      "recall": 0.816,
+      "f1-score": 0.7452054794520548,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.6619718309859155,
+      "recall": 0.752,
+      "f1-score": 0.704119850187266,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6492411467116358,
+      "recall": 0.77,
+      "f1-score": 0.7044830741079597,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.623342175066313,
+      "recall": 0.47,
+      "f1-score": 0.5359179019384265,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.8167330677290837,
+      "recall": 0.82,
+      "f1-score": 0.8183632734530938,
+      "support": 500.0
+    },
+    "accuracy": 0.6722,
+    "macro avg": {
+      "precision": 0.6693726140916948,
+      "recall": 0.6722,
+      "f1-score": 0.6579967878312833,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6693726140916949,
+      "recall": 0.6722,
+      "f1-score": 0.6579967878312833,
+      "support": 5000.0
+    }
+  },
+  "BoW + NaiveBayes": {
+    "Business & Finance": {
+      "precision": 0.512987012987013,
+      "recall": 0.474,
+      "f1-score": 0.49272349272349275,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.7697715289982425,
+      "recall": 0.876,
+      "f1-score": 0.8194574368568756,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.5601092896174863,
+      "recall": 0.41,
+      "f1-score": 0.47344110854503463,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.5950095969289827,
+      "recall": 0.62,
+      "f1-score": 0.6072477962781586,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.6081277213352685,
+      "recall": 0.838,
+      "f1-score": 0.704793944491169,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.7108655616942909,
+      "recall": 0.772,
+      "f1-score": 0.7401725790987536,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.6985446985446986,
+      "recall": 0.672,
+      "f1-score": 0.6850152905198776,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.7163561076604554,
+      "recall": 0.692,
+      "f1-score": 0.7039674465920651,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.5707762557077626,
+      "recall": 0.5,
+      "f1-score": 0.5330490405117271,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.8482142857142857,
+      "recall": 0.76,
+      "f1-score": 0.8016877637130801,
+      "support": 500.0
+    },
+    "accuracy": 0.6614,
+    "macro avg": {
+      "precision": 0.6590762059188486,
+      "recall": 0.6613999999999999,
+      "f1-score": 0.6561555899330234,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6590762059188485,
+      "recall": 0.6614,
+      "f1-score": 0.6561555899330235,
+      "support": 5000.0
+    }
+  },
+  "GloVe + GRU": {
+    "Business & Finance": {
+      "precision": 0.5327868852459017,
+      "recall": 0.39,
+      "f1-score": 0.4503464203233256,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.703875968992248,
+      "recall": 0.908,
+      "f1-score": 0.7930131004366813,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.46611909650924027,
+      "recall": 0.454,
+      "f1-score": 0.45997973657548125,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.6446808510638298,
+      "recall": 0.606,
+      "f1-score": 0.6247422680412371,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.6449612403100775,
+      "recall": 0.832,
+      "f1-score": 0.7266375545851529,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.7449799196787149,
+      "recall": 0.742,
+      "f1-score": 0.7434869739478958,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.7266949152542372,
+      "recall": 0.686,
+      "f1-score": 0.7057613168724279,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6692759295499021,
+      "recall": 0.684,
+      "f1-score": 0.6765578635014837,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.568445475638051,
+      "recall": 0.49,
+      "f1-score": 0.5263157894736842,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.8421052631578947,
+      "recall": 0.8,
+      "f1-score": 0.8205128205128205,
+      "support": 500.0
+    },
+    "accuracy": 0.6592,
+    "macro avg": {
+      "precision": 0.6543925545400098,
+      "recall": 0.6592,
+      "f1-score": 0.652735384427019,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6543925545400098,
+      "recall": 0.6592,
+      "f1-score": 0.6527353844270191,
+      "support": 5000.0
+    }
+  },
+  "Skip-gram + BiLSTM": {
+    "Business & Finance": {
+      "precision": 0.5732899022801303,
+      "recall": 0.352,
+      "f1-score": 0.436183395291202,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.7131410256410257,
+      "recall": 0.89,
+      "f1-score": 0.791814946619217,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.44064748201438847,
+      "recall": 0.49,
+      "f1-score": 0.4640151515151515,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.5430210325047801,
+      "recall": 0.568,
+      "f1-score": 0.555229716520039,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.6841155234657039,
+      "recall": 0.758,
+      "f1-score": 0.7191650853889943,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.789838337182448,
+      "recall": 0.684,
+      "f1-score": 0.7331189710610932,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.7236842105263158,
+      "recall": 0.66,
+      "f1-score": 0.6903765690376569,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6784232365145229,
+      "recall": 0.654,
+      "f1-score": 0.6659877800407332,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.49915397631133673,
+      "recall": 0.59,
+      "f1-score": 0.5407882676443629,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.770042194092827,
+      "recall": 0.73,
+      "f1-score": 0.7494866529774127,
+      "support": 500.0
+    },
+    "accuracy": 0.6376,
+    "macro avg": {
+      "precision": 0.6415356920533479,
+      "recall": 0.6376,
+      "f1-score": 0.6346166536095862,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6415356920533479,
+      "recall": 0.6376,
+      "f1-score": 0.6346166536095863,
+      "support": 5000.0
+    }
+  },
+  "Skip-gram + BiGRU": {
+    "Business & Finance": {
+      "precision": 0.6046511627906976,
+      "recall": 0.312,
+      "f1-score": 0.41160949868073876,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.7170731707317073,
+      "recall": 0.882,
+      "f1-score": 0.7910313901345292,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.4528985507246377,
+      "recall": 0.5,
+      "f1-score": 0.4752851711026616,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.5462962962962963,
+      "recall": 0.59,
+      "f1-score": 0.5673076923076923,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.7083333333333334,
+      "recall": 0.748,
+      "f1-score": 0.7276264591439688,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.7368421052631579,
+      "recall": 0.728,
+      "f1-score": 0.7323943661971831,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.6911196911196911,
+      "recall": 0.716,
+      "f1-score": 0.7033398821218074,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6238532110091743,
+      "recall": 0.68,
+      "f1-score": 0.6507177033492823,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.5511111111111111,
+      "recall": 0.496,
+      "f1-score": 0.5221052631578947,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.756,
+      "recall": 0.756,
+      "f1-score": 0.756,
+      "support": 500.0
+    },
+    "accuracy": 0.6408,
+    "macro avg": {
+      "precision": 0.6388178632379806,
+      "recall": 0.6407999999999999,
+      "f1-score": 0.6337417426195758,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6388178632379806,
+      "recall": 0.6408,
+      "f1-score": 0.6337417426195758,
+      "support": 5000.0
+    }
+  },
+  "TF-IDF + RandomForest": {
+    "Business & Finance": {
+      "precision": 0.603030303030303,
+      "recall": 0.398,
+      "f1-score": 0.4795180722891566,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.6918335901386748,
+      "recall": 0.898,
+      "f1-score": 0.7815491731940818,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.5885885885885885,
+      "recall": 0.392,
+      "f1-score": 0.47058823529411764,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.5082266910420475,
+      "recall": 0.556,
+      "f1-score": 0.5310410697230181,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.5832167832167832,
+      "recall": 0.834,
+      "f1-score": 0.6864197530864198,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.6825688073394496,
+      "recall": 0.744,
+      "f1-score": 0.7119617224880382,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.693359375,
+      "recall": 0.71,
+      "f1-score": 0.7015810276679841,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6419965576592083,
+      "recall": 0.746,
+      "f1-score": 0.6901017576318224,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.6428571428571429,
+      "recall": 0.414,
+      "f1-score": 0.5036496350364964,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.8068669527896996,
+      "recall": 0.752,
+      "f1-score": 0.7784679089026915,
+      "support": 500.0
+    },
+    "accuracy": 0.6444,
+    "macro avg": {
+      "precision": 0.6442544791661897,
+      "recall": 0.6444,
+      "f1-score": 0.6334878355313827,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6442544791661898,
+      "recall": 0.6444,
+      "f1-score": 0.6334878355313827,
+      "support": 5000.0
+    }
+  },
+  "BoW + RandomForest": {
+    "Business & Finance": {
+      "precision": 0.5950155763239875,
+      "recall": 0.382,
+      "f1-score": 0.46528623629719856,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.6893353941267388,
+      "recall": 0.892,
+      "f1-score": 0.7776809067131648,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.5867507886435331,
+      "recall": 0.372,
+      "f1-score": 0.45532435740514077,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.47875816993464054,
+      "recall": 0.586,
+      "f1-score": 0.5269784172661871,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.575208913649025,
+      "recall": 0.826,
+      "f1-score": 0.6781609195402298,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.6928838951310862,
+      "recall": 0.74,
+      "f1-score": 0.7156673114119922,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.6724137931034483,
+      "recall": 0.702,
+      "f1-score": 0.6868884540117417,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6605504587155964,
+      "recall": 0.72,
+      "f1-score": 0.6889952153110048,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.6448598130841121,
+      "recall": 0.414,
+      "f1-score": 0.5042630937880633,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.8185745140388769,
+      "recall": 0.758,
+      "f1-score": 0.7871235721703012,
+      "support": 500.0
+    },
+    "accuracy": 0.6392,
+    "macro avg": {
+      "precision": 0.6414351316751045,
+      "recall": 0.6392,
+      "f1-score": 0.6286368483915025,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6414351316751046,
+      "recall": 0.6392,
+      "f1-score": 0.6286368483915025,
+      "support": 5000.0
+    }
+  },
+  "GloVe + BiSimpleRNN": {
+    "Business & Finance": {
+      "precision": 0.5102040816326531,
+      "recall": 0.4,
+      "f1-score": 0.4484304932735426,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.7431506849315068,
+      "recall": 0.868,
+      "f1-score": 0.8007380073800738,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.40373563218390807,
+      "recall": 0.562,
+      "f1-score": 0.4698996655518395,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.555956678700361,
+      "recall": 0.616,
+      "f1-score": 0.5844402277039848,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.7043478260869566,
+      "recall": 0.648,
+      "f1-score": 0.675,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.6536502546689303,
+      "recall": 0.77,
+      "f1-score": 0.7070707070707071,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.6940451745379876,
+      "recall": 0.676,
+      "f1-score": 0.684903748733536,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.7548387096774194,
+      "recall": 0.468,
+      "f1-score": 0.5777777777777777,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.5758293838862559,
+      "recall": 0.486,
+      "f1-score": 0.527114967462039,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.8023715415019763,
+      "recall": 0.812,
+      "f1-score": 0.8071570576540755,
+      "support": 500.0
+    },
+    "accuracy": 0.6306,
+    "macro avg": {
+      "precision": 0.6398129967807955,
+      "recall": 0.6306,
+      "f1-score": 0.6282532652607576,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6398129967807956,
+      "recall": 0.6306,
+      "f1-score": 0.6282532652607576,
+      "support": 5000.0
+    }
+  },
+  "BoW + LogisticRegression": {
+    "Business & Finance": {
+      "precision": 0.460446247464503,
+      "recall": 0.454,
+      "f1-score": 0.45720040281973817,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.806841046277666,
+      "recall": 0.802,
+      "f1-score": 0.8044132397191575,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.4444444444444444,
+      "recall": 0.456,
+      "f1-score": 0.4501480750246792,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.5184534270650264,
+      "recall": 0.59,
+      "f1-score": 0.5519176800748363,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.6666666666666666,
+      "recall": 0.72,
+      "f1-score": 0.6923076923076923,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.6797642436149313,
+      "recall": 0.692,
+      "f1-score": 0.6858275520317145,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.6875,
+      "recall": 0.638,
+      "f1-score": 0.6618257261410788,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6198830409356725,
+      "recall": 0.636,
+      "f1-score": 0.6278381046396841,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.5517241379310345,
+      "recall": 0.48,
+      "f1-score": 0.5133689839572193,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.8072805139186295,
+      "recall": 0.754,
+      "f1-score": 0.7797311271975181,
+      "support": 500.0
+    },
+    "accuracy": 0.6222,
+    "macro avg": {
+      "precision": 0.6243003768318575,
+      "recall": 0.6222,
+      "f1-score": 0.6224578583913318,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6243003768318574,
+      "recall": 0.6222,
+      "f1-score": 0.6224578583913318,
+      "support": 5000.0
+    }
+  },
+  "Skip-gram + GRU": {
+    "Business & Finance": {
+      "precision": 0.53125,
+      "recall": 0.374,
+      "f1-score": 0.43896713615023475,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.7341137123745819,
+      "recall": 0.878,
+      "f1-score": 0.7996357012750456,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.45726495726495725,
+      "recall": 0.428,
+      "f1-score": 0.44214876033057854,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.641399416909621,
+      "recall": 0.44,
+      "f1-score": 0.5219454329774614,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.670753064798599,
+      "recall": 0.766,
+      "f1-score": 0.715219421101774,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.6738351254480287,
+      "recall": 0.752,
+      "f1-score": 0.7107750472589792,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.6396551724137931,
+      "recall": 0.742,
+      "f1-score": 0.687037037037037,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6632653061224489,
+      "recall": 0.65,
+      "f1-score": 0.6565656565656566,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.5494252873563218,
+      "recall": 0.478,
+      "f1-score": 0.5112299465240642,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.6628099173553719,
+      "recall": 0.802,
+      "f1-score": 0.7257918552036199,
+      "support": 500.0
+    },
+    "accuracy": 0.631,
+    "macro avg": {
+      "precision": 0.6223771960043724,
+      "recall": 0.631,
+      "f1-score": 0.6209315994424451,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6223771960043724,
+      "recall": 0.631,
+      "f1-score": 0.620931599442445,
+      "support": 5000.0
+    }
+  },
+  "Skip-gram + DNN": {
+    "Business & Finance": {
+      "precision": 0.4964705882352941,
+      "recall": 0.422,
+      "f1-score": 0.4562162162162162,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.6809160305343511,
+      "recall": 0.892,
+      "f1-score": 0.7722943722943723,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.5352564102564102,
+      "recall": 0.334,
+      "f1-score": 0.41133004926108374,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.5446808510638298,
+      "recall": 0.512,
+      "f1-score": 0.5278350515463918,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.620414673046252,
+      "recall": 0.778,
+      "f1-score": 0.6903283052351376,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.6848816029143898,
+      "recall": 0.752,
+      "f1-score": 0.7168732125834127,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.6427184466019418,
+      "recall": 0.662,
+      "f1-score": 0.6522167487684729,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6749482401656315,
+      "recall": 0.652,
+      "f1-score": 0.6632756866734486,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.5411764705882353,
+      "recall": 0.46,
+      "f1-score": 0.4972972972972973,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.7105751391465677,
+      "recall": 0.766,
+      "f1-score": 0.737247353224254,
+      "support": 500.0
+    },
+    "accuracy": 0.623,
+    "macro avg": {
+      "precision": 0.6132038452552903,
+      "recall": 0.623,
+      "f1-score": 0.6124914293100088,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6132038452552903,
+      "recall": 0.623,
+      "f1-score": 0.6124914293100087,
+      "support": 5000.0
+    }
+  },
+  "Skip-gram + BiSimpleRNN": {
+    "Business & Finance": {
+      "precision": 0.5025125628140703,
+      "recall": 0.4,
+      "f1-score": 0.44543429844098,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.7074721780604134,
+      "recall": 0.89,
+      "f1-score": 0.7883082373782108,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.42105263157894735,
+      "recall": 0.384,
+      "f1-score": 0.401673640167364,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.5361305361305362,
+      "recall": 0.46,
+      "f1-score": 0.4951560818083961,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.717948717948718,
+      "recall": 0.672,
+      "f1-score": 0.6942148760330579,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.6302931596091205,
+      "recall": 0.774,
+      "f1-score": 0.6947935368043088,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.6384892086330936,
+      "recall": 0.71,
+      "f1-score": 0.6723484848484849,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6711711711711712,
+      "recall": 0.596,
+      "f1-score": 0.6313559322033898,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.4665461121157324,
+      "recall": 0.516,
+      "f1-score": 0.49002849002849,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.7924944812362031,
+      "recall": 0.718,
+      "f1-score": 0.7534102833158447,
+      "support": 500.0
+    },
+    "accuracy": 0.612,
+    "macro avg": {
+      "precision": 0.6084110759298006,
+      "recall": 0.6120000000000001,
+      "f1-score": 0.6066723861028527,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6084110759298005,
+      "recall": 0.612,
+      "f1-score": 0.6066723861028527,
+      "support": 5000.0
+    }
+  },
+  "Skip-gram + LSTM": {
+    "Business & Finance": {
+      "precision": 0.4622222222222222,
+      "recall": 0.416,
+      "f1-score": 0.4378947368421053,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.7338983050847457,
+      "recall": 0.866,
+      "f1-score": 0.7944954128440367,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.401330376940133,
+      "recall": 0.362,
+      "f1-score": 0.38065194532071506,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.6138888888888889,
+      "recall": 0.442,
+      "f1-score": 0.513953488372093,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.6946236559139785,
+      "recall": 0.646,
+      "f1-score": 0.6694300518134715,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.5571428571428572,
+      "recall": 0.78,
+      "f1-score": 0.65,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.6794055201698513,
+      "recall": 0.64,
+      "f1-score": 0.659114315139032,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.6338797814207651,
+      "recall": 0.696,
+      "f1-score": 0.663489037178265,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.4895833333333333,
+      "recall": 0.47,
+      "f1-score": 0.47959183673469385,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.762396694214876,
+      "recall": 0.738,
+      "f1-score": 0.75,
+      "support": 500.0
+    },
+    "accuracy": 0.6056,
+    "macro avg": {
+      "precision": 0.6028371635331651,
+      "recall": 0.6056000000000001,
+      "f1-score": 0.5998620824244413,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.6028371635331651,
+      "recall": 0.6056,
+      "f1-score": 0.5998620824244413,
+      "support": 5000.0
+    }
+  },
+  "GloVe + SimpleRNN": {
+    "Business & Finance": {
+      "precision": 0.39552238805970147,
+      "recall": 0.318,
+      "f1-score": 0.352549889135255,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.6097560975609756,
+      "recall": 0.9,
+      "f1-score": 0.7269789983844911,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.2857142857142857,
+      "recall": 0.02,
+      "f1-score": 0.037383177570093455,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.7089552238805971,
+      "recall": 0.38,
+      "f1-score": 0.4947916666666667,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.5066666666666667,
+      "recall": 0.76,
+      "f1-score": 0.608,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.5966735966735967,
+      "recall": 0.574,
+      "f1-score": 0.5851172273190621,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.5382003395585738,
+      "recall": 0.634,
+      "f1-score": 0.5821854912764004,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.44960362400906,
+      "recall": 0.794,
+      "f1-score": 0.57411424439624,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.45209580838323354,
+      "recall": 0.302,
+      "f1-score": 0.36211031175059955,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.7442307692307693,
+      "recall": 0.774,
+      "f1-score": 0.7588235294117647,
+      "support": 500.0
+    },
+    "accuracy": 0.5456,
+    "macro avg": {
+      "precision": 0.5287418799737459,
+      "recall": 0.5456,
+      "f1-score": 0.5082054535910573,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.528741879973746,
+      "recall": 0.5456,
+      "f1-score": 0.5082054535910574,
+      "support": 5000.0
+    }
+  },
+  "Skip-gram + SimpleRNN": {
+    "Business & Finance": {
+      "precision": 0.45925925925925926,
+      "recall": 0.124,
+      "f1-score": 0.1952755905511811,
+      "support": 500.0
+    },
+    "Computers & Internet": {
+      "precision": 0.6858054226475279,
+      "recall": 0.86,
+      "f1-score": 0.7630878438331854,
+      "support": 500.0
+    },
+    "Education & Reference": {
+      "precision": 0.32075471698113206,
+      "recall": 0.034,
+      "f1-score": 0.06148282097649186,
+      "support": 500.0
+    },
+    "Entertainment & Music": {
+      "precision": 0.5113122171945701,
+      "recall": 0.226,
+      "f1-score": 0.31345353675450766,
+      "support": 500.0
+    },
+    "Family & Relationships": {
+      "precision": 0.38447488584474887,
+      "recall": 0.842,
+      "f1-score": 0.5278996865203762,
+      "support": 500.0
+    },
+    "Health": {
+      "precision": 0.503793626707132,
+      "recall": 0.664,
+      "f1-score": 0.5729076790336497,
+      "support": 500.0
+    },
+    "Politics & Government": {
+      "precision": 0.5218855218855218,
+      "recall": 0.62,
+      "f1-score": 0.56672760511883,
+      "support": 500.0
+    },
+    "Science & Mathematics": {
+      "precision": 0.4592696629213483,
+      "recall": 0.654,
+      "f1-score": 0.5396039603960396,
+      "support": 500.0
+    },
+    "Society & Culture": {
+      "precision": 0.36971046770601335,
+      "recall": 0.332,
+      "f1-score": 0.3498419388830348,
+      "support": 500.0
+    },
+    "Sports": {
+      "precision": 0.6373626373626373,
+      "recall": 0.58,
+      "f1-score": 0.6073298429319371,
+      "support": 500.0
+    },
+    "accuracy": 0.4936,
+    "macro avg": {
+      "precision": 0.48536284185098905,
+      "recall": 0.4936,
+      "f1-score": 0.4497610504999233,
+      "support": 5000.0
+    },
+    "weighted avg": {
+      "precision": 0.4853628418509891,
+      "recall": 0.4936,
+      "f1-score": 0.4497610504999234,
+      "support": 5000.0
+    }
+  }
+}

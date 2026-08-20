@@ -1,0 +1,6 @@
+when,action,locked_after,detail
+20:04:13,seal,True,loaded from disk and sealed
+20:04:38,diagnostic,True,DIAGNOSTIC (non-decisional): Phase-1 EDA: measure train->test OOV rate for the report
+20:05:52,unlock,False,"Section 7: all preprocessing, representation fitting, hyperparameter tuning and model training is complete and frozen; the test split is now used once, for final evaluation."
+20:05:52,read,False,final evaluation of all 22 trained models
+20:05:53,relock,True,returned to sealed state
